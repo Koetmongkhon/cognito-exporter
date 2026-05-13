@@ -11,3 +11,8 @@ wheels/
 
 # Mac OS
 .DS_Store
+
+# Project
+output
+.env
+output.csv
