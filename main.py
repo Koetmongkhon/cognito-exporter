@@ -12,6 +12,7 @@ def exports(args, config):
     client = boto3.client("cognito-idp")
     exporter = Exporter(client, config)
     users = exporter.list_all_accounts()
+    users.sort(key=lambda x: x["email"].lower())
 
     print("export user accounts success:", users)
 
